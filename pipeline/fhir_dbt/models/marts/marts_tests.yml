@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: dim_patient
+    columns:
+      - name: patient_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fact_vital_signs
+    columns:
+      - name: vital_sign_id
+        tests:
+          - unique
+          - not_null
+      - name: patient_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_patient')
+                field: patient_id
+
+  - name: fact_lab_results
+    columns:
+      - name: lab_result_id
+        tests:
+          - unique
+          - not_null
+      - name: patient_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_patient')
+                field: patient_id
+      - name: lab_panel
+        tests:
+          - not_null

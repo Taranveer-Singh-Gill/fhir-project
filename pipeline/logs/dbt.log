@@ -1,0 +1,30 @@
+[0m16:42:10.847498 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001950D3B63C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000195099BB390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001950F493C50>]}
+
+
+============================== 16:42:10.853558 | be6f4d30-7670-4de4-a398-3fe8053df529 ==============================
+[0m16:42:10.853558 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:42:10.854677 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\jonny\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init fhir_dbt', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:42:10.867931 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\jonny\.dbt
+[0m16:42:10.870344 [debug] [MainThread]: Starter project path: C:\Users\jonny\Git\fhir_project\pipeline\venv\Lib\site-packages\dbt\include\starter_project
+[0m16:42:10.891050 [info ] [MainThread]: 
+Your new dbt project "fhir_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:42:10.892019 [info ] [MainThread]: Setting up your profile.
+[0m16:43:18.366107 [info ] [MainThread]: Profile fhir_dbt written to C:\Users\jonny\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:43:18.367265 [debug] [MainThread]: Command `dbt init` succeeded at 16:43:18.367096 after 67.63 seconds
+[0m16:43:18.367687 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001950F605810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001950F625490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001950F4DD9D0>]}
+[0m16:43:18.368110 [debug] [MainThread]: Flushing usage events
+[0m16:43:19.158669 [debug] [MainThread]: An error was encountered while trying to flush usage events
