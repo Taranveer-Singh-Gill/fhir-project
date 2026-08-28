@@ -1,0 +1,18 @@
+# Environment / secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Raw healthcare data
+data/
+
+# macOS
+.DS_Store
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
