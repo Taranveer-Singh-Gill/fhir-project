@@ -10,8 +10,17 @@ SELECT
     id AS observation_id,
 
     -- References: extract UUIDs
-    REPLACE(resource->'subject'->>'reference', 'Patient/', '') AS patient_id,
-    REPLACE(resource->'encounter'->>'reference', 'Encounter/', '') AS encounter_id,
+REPLACE(
+    REPLACE(resource->'subject'->>'reference', 'Patient/', ''),
+    'urn:uuid:',
+    ''
+) AS patient_id,
+
+REPLACE(
+    REPLACE(resource->'encounter'->>'reference', 'Encounter/', ''),
+    'urn:uuid:',
+    ''
+) AS encounter_id,	
 
     -- Observation metadata
     resource->>'status' AS status,

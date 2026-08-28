@@ -10,7 +10,11 @@ SELECT
     id AS encounter_id,
 
     -- Patient reference: extract UUID from "Patient/uuid"
-    REPLACE(resource->'subject'->>'reference', 'Patient/', '') AS patient_id,
+    REPLACE(
+    REPLACE(resource->'subject'->>'reference', 'Patient/', ''),
+    'urn:uuid:',
+    ''
+) AS patient_id,
 
     -- Encounter details
     resource->>'status' AS status,
