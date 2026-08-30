@@ -56,7 +56,7 @@ The project demonstrates a **medallion architecture (Bronze → Silver → Gold)
                        ▼
                 Analytics / BI
 ```
-![FHIR Data Engineering Lineage Graph](docs/images/Lineage Graph.png)
+![FHIR Data Engineering Lineage Graph](docs/images/LineageGraph.png)
 ---
 
 ## Pipeline Layers
