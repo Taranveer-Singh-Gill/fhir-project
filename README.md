@@ -8,6 +8,8 @@ The project demonstrates a **medallion architecture (Bronze → Silver → Gold)
 
 ## Architecture
 
+![FHIR Data Engineering Pipeline Architecture](docs/images/architecture.png)
+
 ```text
                     Synthea
               Synthetic FHIR R4 Data
